@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RGB Image Plotter</title>
+</head>
+<body>
+    <h1>Choose or Upload an Image</h1>
+    <form action="/plot" method="post" enctype="multipart/form-data">
+        <label for="image_select">Select an image:</label>
+        <select name="image_select" id="image_select">
+            <!-- Images will be populated here -->
+        </select>
+        <br><br>
+        <label for="image_upload">Or upload an image:</label>
+        <input type="file" name="image_upload" id="image_upload" accept="image/*">
+        <br><br>
+        <input type="submit" value="Plot Image">
+    </form>
+    <div id="plot">
+        <!-- Plot will be rendered here -->
+    </div>
+</body>
+</html>

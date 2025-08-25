@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RGB Color Space Plotter</title>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <script src="rgb_plot.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        #plot { width: 800px; height: 600px; }
+    </style>
+</head>
+<body>
+    <h1>RGB Color Space Plotter</h1>
+    <form id="imageForm">
+        <label for="imageSelect">Select an image:</label>
+        <select id="imageSelect">
+            <option value="rgb_images_unzipped/rgb_images/solid_red.png">solid_red.png</option>
+            <option value="rgb_images_unzipped/rgb_images/solid_green.png">solid_green.png</option>
+            <option value="rgb_images_unzipped/rgb_images/solid_blue.png">solid_blue.png</option>
+            <option value="rgb_images_unzipped/rgb_images/solid_white.png">solid_white.png</option>
+            <option value="rgb_images_unzipped/rgb_images/solid_black.png">solid_black.png</option>
+            <option value="rgb_images_unzipped/rgb_images/solid_yellow.png">solid_yellow.png</option>
+            <option value="rgb_images_unzipped/rgb_images/solid_cyan.png">solid_cyan.png</option>
+            <option value="rgb_images_unzipped/rgb_images/solid_magenta.png">solid_magenta.png</option>
+            <option value="rgb_images_unzipped/rgb_images/shades_red.png">shades_red.png</option>
+            <option value="rgb_images_unzipped/rgb_images/shades_green.png">shades_green.png</option>
+            <option value="rgb_images_unzipped/rgb_images/shades_blue.png">shades_blue.png</option>
+            <option value="rgb_images_unzipped/rgb_images/shades_gray.png">shades_gray.png</option>
+            <option value="rgb_images_unzipped/rgb_images/checkerboard_red_green.png">checkerboard_red_green.png</option>
+            <option value="rgb_images_unzipped/rgb_images/checkerboard_blue_yellow.png">checkerboard_blue_yellow.png</option>
+            <option value="rgb_images_unzipped/rgb_images/checkerboard_black_white.png">checkerboard_black_white.png</option>
+            <option value="rgb_images_unzipped/rgb_images/gradient_black_to_white.png">gradient_black_to_white.png</option>
+            <option value="rgb_images_unzipped/rgb_images/gradient_red_to_blue.png">gradient_red_to_blue.png</option>
+            <option value="rgb_images_unzipped/rgb_images/gradient_red_to_green.png">gradient_red_to_green.png</option>
+            <option value="rgb_images_unzipped/rgb_images/gradient_green_to_blue.png">gradient_green_to_blue.png</option>
+        </select>
+        <br><br>
+        <label for="imageUpload">Or upload an image:</label>
+        <input type="file" id="imageUpload" accept="image/*">
+        <br><br>
+        <button type="button" onclick="handleImage()">Plot Image</button>
+    </form>
+    <br>
+    <canvas id="hiddenCanvas" style="display:none;"></canvas>
+    <div id="plot"></div>
+</body>
+</html>
